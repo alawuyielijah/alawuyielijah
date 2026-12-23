@@ -1,16 +1,37 @@
-## Hi there 👋
+# Alawuyi Elijah Ololade
 
-<!--
-**alawuyielijah/alawuyielijah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Support Specialist | Computer Networks | Software Developer**
+Lagos, Nigeria · Open to remote opportunities
 
-Here are some ideas to get you started:
+Computer Science graduate with hands-on experience in computer networking, system configuration, and technical support. Recently completed intensive software development training in HTML, CSS, and JavaScript, with a completed full-stack capstone project demonstrating API development, database design, automated testing, and continuous integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Competencies
+
+- **IT Support & Networking:** system setup and configuration, network troubleshooting, hardware and software support
+- **Software Development:** HTML, CSS, JavaScript, Node.js, REST APIs, SQLite
+- **Tools:** VS Code, Git, GitHub, GitHub Actions (CI)
+- **Remote Operations:** Microsoft Excel, Google Sheets, data management, online research, record-keeping
+
+## Featured Project
+
+**Event Ticketing and Booking System** — [View repository](https://github.com/alawuyielijah/dsa-project-2026/tree/build-9)
+
+A group capstone application for event publishing, ticket booking and payment, time-based refunds, waitlist management, and secure ticket check-in. Built with Node.js and SQLite, covered by 216 automated tests, with CI running on every push.
+
+## Professional Experience
+
+- **Virtual Assistant & Data Entry** — Freelance, Remote · 2025–2026
+- **Computer Networking and Configuration** — Skye World Technologies · 2021–2023
+
+## Education & Training
+
+- **Software Development Training** — The Incubator Hub · Completed December 2026
+- **B.Sc. Computer Science** — Tai Solarin University of Education (TASUED) · 2023
+- **National Youth Service Corps (NYSC)** — Completed 2023–2024
+
+## Contact
+
+- **Email:** Alawuyi.elijah2018@gmail.com
+- **GitHub:** https://github.com/alawuyielijah
+
+*Open to entry-level IT support, software development, and related roles in Lagos and remote.*
